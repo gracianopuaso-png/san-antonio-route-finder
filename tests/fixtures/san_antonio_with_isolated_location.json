@@ -1,0 +1,42 @@
+{
+  "note": "TEST FIXTURE ONLY: the real San Antonio map plus one extra location with no roads, used to demonstrate and test the 'no route exists' message.",
+  "municipality": "San Antonio, Northern Samar, Philippines (test fixture)",
+  "locations": [
+    "Burabod",
+    "Church",
+    "Dalupirit",
+    "Fire Station",
+    "Health Office",
+    "Manraya",
+    "Municipal Hall",
+    "Pilar",
+    "Police Station",
+    "Public Market",
+    "Rizal",
+    "Rock Formation",
+    "San Antonio District Hospital",
+    "San Nicolas",
+    "Unconnected Test Location",
+    "Vinisitahan"
+  ],
+  "roads": [
+    {"from": "Public Market", "to": "Police Station", "two_way": true},
+    {"from": "Vinisitahan", "to": "Police Station", "two_way": true},
+    {"from": "Vinisitahan", "to": "Dalupirit", "two_way": true},
+    {"from": "Police Station", "to": "Municipal Hall", "two_way": true},
+    {"from": "Police Station", "to": "Church", "two_way": true},
+    {"from": "Municipal Hall", "to": "Church", "two_way": true},
+    {"from": "Municipal Hall", "to": "Health Office", "two_way": true},
+    {"from": "Church", "to": "Health Office", "two_way": true},
+    {"from": "Church", "to": "Dalupirit", "two_way": true},
+    {"from": "Municipal Hall", "to": "San Antonio District Hospital", "two_way": true},
+    {"from": "San Antonio District Hospital", "to": "Fire Station", "two_way": true},
+    {"from": "Fire Station", "to": "Burabod", "two_way": true},
+    {"from": "Burabod", "to": "Pilar", "two_way": true},
+    {"from": "Pilar", "to": "Manraya", "two_way": true},
+    {"from": "Manraya", "to": "Rizal", "two_way": true},
+    {"from": "Rizal", "to": "San Nicolas", "two_way": true},
+    {"from": "San Nicolas", "to": "Rock Formation", "two_way": true},
+    {"from": "Rock Formation", "to": "Dalupirit", "two_way": true}
+  ]
+}
